@@ -2,6 +2,12 @@
 
 Removals and merges are named here so nothing disappears silently. Format follows Keep a Changelog; dates are when the change was pushed.
 
+## 2026-12-24
+
+### Changed
+
+- `mia`: vendored copy updated to `notmehul/mia` @ `42c50f3`. The exemplar and intake notes now match the anonymized upstream.
+
 ## 2026-10-18
 
 ### Added

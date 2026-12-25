@@ -2,6 +2,12 @@
 
 Removals and merges are named here so nothing disappears silently. Format follows Keep a Changelog; dates are when the change was pushed.
 
+## 2026-12-25
+
+### Changed
+
+- `mia`: vendored copy updated to `notmehul/mia` @ `d09edcc`. The exemplar now uses the replacement sample figures.
+
 ## 2026-12-24
 
 ### Changed

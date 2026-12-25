@@ -14,7 +14,7 @@ What the code host, a developer forum and practitioner content say about the mem
 
 | Claim | Verdict | Evidence | Tier | Confidence |
 |---|---|---|---|---|
-| Cloud-native vendors cannot retrofit local-first sovereignty | Contradicted | Recallio built and shipped Recallio Local; Quillgraph raised $7.5M for a systems language offline engine; Membase ships a free offline self-hosted tier. | A | Medium |
+| Vendors who built on the cloud cannot add local-first later | Contradicted | Recallio built and shipped Recallio Local; Quillgraph raised $7.5M for a systems language offline engine; Membase ships a free offline self-hosted tier. | A | Medium |
 | Developers voice real pain about cloud-only memory | Nuanced | Self-hosting requests in three repos, framed as 'run your product on my infra'. Sovereignty framing comes from vendor marketing. | A/B | Medium |
 | The Recallio Local sunset shows open white space | Nuanced | Negligible launch engagement, unresolved bugs, redirect to the self-hosted server, no stated cause. | A | Medium |
 | Existing memory layers have accuracy and contradiction problems | Partly confirmed | Strong for Recallio (three independent reports of the same defect). Not corroborated for Tessera or Halcyon. | A | Medium |

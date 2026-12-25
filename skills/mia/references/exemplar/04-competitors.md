@@ -26,7 +26,7 @@ Organised by the purchase a buyer actually makes when they want AI over what the
 |---|---|---|---|---|---|---|
 | **Group 7: standalone memory APIs (Keel's category)** |  |  |  |  |  |  |
 | 1 | 7.0 | [Recallio](https://sources.example/001) | $0 / $19 / $249 / custom. ~62.5K stars on the code host, 186M API calls a quarter, no ARR. | 24.0 | Series A, 2025-10, a US seed fund | The benchmark Northlake named but has not run. Built and retired Recallio Local, a local-first agent-protocol memory server: Northlake's product, withdrawn by the biggest funnel. |
-| 2 | 7.0 | [Membase](https://sources.example/002) | $0 / $19 / $100 / $399 self-hosted / air-gapped Enterprise. Self-published the public benchmark #1. | 3.0 | Seed, 2025-10, a US seed fund | 'Same thing on cloud' per the founder. Now sells self-hosted and air-gapped, clearing the residency gate from a better-distributed position. |
+| 2 | 7.0 | [Membase](https://sources.example/002) | $0 / $19 / $100 / $399 self-hosted / air-gapped Enterprise. Self-published the public benchmark #1. | 3.0 | Seed, 2025-10, a US seed fund | 'Our product, hosted' per the founder. Now sells self-hosted and air-gapped, clearing the residency gate from a better-distributed position. |
 | 3 | 7.0 | [Tessera](https://sources.example/003) | $125 / $375 / custom. Tessera's engine ~27K stars; the standard security attestation, health-data attestation; large-enterprise logos. | 0.5 | Seed, 2024-04, an accelerator | Closest architectural analogue. Its relational and temporal signal is live; Keel's ships at weight 0. Proves $0.5M is survivable when open source does the distribution. |
 | 4 | 7.0 | [Halcyon](https://sources.example/004) | Free BYOK, $20 Pro. Halcyon's paper 13K+ stars. $70M post-money at seed. | 10.0 | Seed, 2024-09, a US VC | Research-credibility comp: peer-reviewed paper, PhD team, $70M post with zero revenue. Northlake offers an unseen patent instead. |
 | 5 | 7.0 | [Quillgraph](https://sources.example/005) | OSS core; managed cloud in build. Berlin, ~24 staff. | 9.1 | Seed $7.5M, 2026-02, a US seed fund | Most direct threat: raised specifically to build a systems language edge engine for offline, private memory, the differentiation Northlake calls unretrofittable. |
@@ -59,7 +59,7 @@ Organised by the purchase a buyer actually makes when they want AI over what the
 
 | Claim | Occupied from | By | Read |
 |---|---|---|---|
-| Local-first, sovereign, cited memory | Above | Recallio's Recallio Local: local dashboard, per-client revoke, audit logs, the agent protocol. Shipped May 2025, now sunset. | Falsifies 'cloud vendors cannot retrofit local-first'. |
+| Local-first, sovereign, cited memory | Above | Recallio's Recallio Local: local dashboard, per-client revoke, audit logs, the agent protocol. Shipped May 2025, now sunset. | Falsifies 'cloud vendors cannot add local-first later'. |
 |  | Below | Fennel, Sable, Lantern: the shipped surface, free. | The feature surface is not scarce. |
 |  | Side | Quillgraph's $7.5M edge engine; Membase air-gapped; an embedded OSS vector engine. | The window the thesis needs is largely closed. |
 | What remains |  | Content-addressed deterministic citations (Keel); full offline inference with cite-or-abstain on GPU-free hardware (Keel); cryptographically signed evidence packs with plan-time RBAC (Ledgerline). | Real, months not weeks to copy, not structurally protected. The sharpest one is on Ledgerline. |

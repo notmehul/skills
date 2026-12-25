@@ -71,7 +71,7 @@
 | Solution | Entry paid | Team / mid | Enterprise | Note |
 |---|---|---|---|---|
 | Keel | none | none | Vault: not GA, not priced | Free MIT core; the monetising tier does not exist yet. |
-| Ledgerline | $49 per user, min 3 | $99 per user, min 10 | custom | $1,764 a year at the Pro minimum. The deck's $72K ACV needs 60-120 seats. |
+| Ledgerline | $49 per user, min 3 | $99 per user, min 10 | custom | $1,764 a year at the Pro minimum. The deck's $80K ACV needs 67-136 seats. |
 | Recallio | $19 a month | $249 a month | custom, on-prem, audit, SSO |  |
 | Membase | $19 a month | $100 a month | $399 self-hosted; air-gapped custom |  |
 | Tessera | $125 a month | $375 a month | custom | No free tier. |
@@ -86,7 +86,7 @@
 
 - No hands-on trial of any product. Self-reported benchmark and star counts carry more risk than published prices.
 - Vendor C memory and Snippet were thinly researched; scores there are 'not found'.
-- Excluded by analyst instruction: the 4,500-downloads figure, the $72K ACV, the hedged logos, the patent (zero defensibility until claims are disclosed).
+- Excluded by analyst instruction: the 4,500-downloads figure, the $80K ACV, the hedged logos, the patent (zero defensibility until claims are disclosed).
 
 ```chart
 title: Memory layer: total differentiator score, max 42

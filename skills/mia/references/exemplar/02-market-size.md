@@ -19,7 +19,7 @@ Giving AI models and agents governed, provable access to what an organisation al
 | C | Retrieval and context infrastructure | $3.30B | $7.80B | RAG tooling ($2.69B) plus vector databases ($3.38B), less 25% for bundled platforms. Range $2.0-4.55B. Includes the ~$6M memory-API line. |
 |  | Less: A overlaps B | -$0.84B | -$1.93B | Vantage, Cairn and Warehouse A sell into both. 25% of A. |
 |  | Less: A overlaps C | -$0.54B | -$1.29B | Semantic layer plus knowledge graph for agents (Research house C, $1.07B in 2026) sits in both. Half counted here. |
-| TAM | Total addressable, global | $7.8B | $18.4B | Range $5.6-10.1B in 2026 and $13-27B in 2030. Implied growth ~24% a year. The founder's $23B for 2030 sits inside the range: it counts all of governance, none of retrieval, and deducts no overlap. |
+| TAM | Total addressable, global | $7.8B | $18.4B | Range $5.6-10.1B in 2026 and $13-27B in 2030. Implied growth ~24% a year. The founder's $21.5B for 2030 sits inside the range: it counts all of governance, none of retrieval, and deducts no overlap. |
 | **SAM: the part Northlake can serve** |  |  |  |  |
 |  | Europe share (25%) | $1.95B | $4.59B | Europe is 24.8% of the vector-database market (Research house A) and ~28% of the semantic-web market (deck). Beachhead is the UK plus Europe. |
 |  | Buyers for whom provenance or sovereignty decides the purchase (25%) |  |  | Regulated banking, healthcare and government plus data teams that need audit evidence. Cut from 35% because the data-protection rules require audit trails, not residency. A regulator localisation notification pushes it back above 35%. |
@@ -34,7 +34,7 @@ Giving AI models and agents governed, provable access to what an organisation al
 - What buyers pay today for a standalone AI memory layer is about $6M globally (Recallio's 62M monthly API calls at its published $0.00045 per request, scaled and divided by a 40-60% cohort share; an analyst house's under-1% penetration for Context Graphs agrees). The memory slice of this TAM is demand to be created. Ledgerline's slice has a budget line, a buyer and a price.
 - The TAM without line C (retrieval infrastructure) is $5.0B in 2026 and $11.9B in 2030. Use that if you read retrieval as substrate Northlake builds on rather than budget it competes for.
 - Weakest links, in order: the 40% governance slice, the 25% provenance filter, the 25% overlap haircuts. Together they move the 2026 SOM pool between $45M and $110M.
-- Not used anywhere: the 4,500-downloads claim, the $72K blended ACV (implies 60-120 seats per account at list), the three hedged logos, the patent application.
+- Not used anywhere: the 4,500-downloads claim, the $80K blended ACV (implies 67-136 seats per account at list), the three hedged logos, the patent application.
 
 ## Growth: what drives the 24% and what caps it
 

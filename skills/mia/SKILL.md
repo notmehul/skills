@@ -150,6 +150,6 @@ place.
 
 ---
 
-Vendored from [notmehul/mia](https://github.com/notmehul/mia) @ `42c50f3`, where
+Vendored from [notmehul/mia](https://github.com/notmehul/mia) @ `d09edcc`, where
 it lives as a Claude Code plugin with its tests and design docs. No local
 changes: edit it there, then re-copy `skills/mia/` from that repo into this one.

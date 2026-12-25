@@ -21,7 +21,7 @@ Leeds, incorporated Sep 2023, 6 people, pre-revenue. Raising $1.2M at $8M post-m
 | Team | 6 people, solo founder | Technical case narrated by a part-time advisor with no equity. |
 | package-registry downloads, last month | 410 | Founder claim: ~4,500. |
 | Paying customers | 0 | Plan: 12 paying accounts in 6-8 months from unnamed design partners. |
-| Published price | Ledgerline $49-99 per user per month | Deck's $72K blended ACV implies 60-120 seats per account at list. |
+| Published price | Ledgerline $49-99 per user per month | Deck's $80K blended ACV implies 67-136 seats per account at list. |
 | Memory pure-plays funded | 6 companies, $52M, none past Series A | Tessera reached the standard security attestation and large-enterprise logos on $0.5M with 27K stars on the code host. |
 | Non-dilutive | $60K regional grant, first tranche paid | The only verifiable traction item. |
 
